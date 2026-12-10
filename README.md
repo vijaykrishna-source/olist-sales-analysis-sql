@@ -67,7 +67,8 @@ All figures use delivered orders only. Revenue is the sum of item prices in Braz
 4. Open `olist.db` in DB Browser for SQLite and run the queries from `sql/03_analysis_queries.sql` one at a time in the Execute SQL tab.
 
 ## Author
-Vijay Krishna Chimata
-MCA graduate | Python, SQL, Advanced Excel
-LinkedIn: in.linkedin.com/in/vijay-krishna-chimata
-GitHub: github.com/vijaykrishna-source
+**Vijay Krishna Chimata**
+
+- MCA graduate | Python, SQL, Advanced Excel
+- LinkedIn: in.linkedin.com/in/vijay-krishna-chimata
+- GitHub: github.com/vijaykrishna-source
